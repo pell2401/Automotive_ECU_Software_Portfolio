@@ -1,0 +1,67 @@
+#
+# Support:	Only Development on Windows OS
+#			This strategy could be changed later
+#
+#
+
+############################################################
+# Text
+############################################################
+* text=auto
+
+############################################################
+# C & ADS (TASKING)
+############################################################
+*.h			    text eol=crlf
+*.c			    text eol=crlf
+*.asm       text eol=crlf
+*.src       text eol=crlf
+*.lsl		    text eol=crlf
+.project	  text eol=crlf
+.cproject	  text eol=crlf
+
+############################################################
+# Tester Tool (Visual Studio / .NET (C#) / C++)
+############################################################
+*.cs        text eol=crlf
+*.cpp       text eol=crlf
+*.csproj    text eol=crlf
+*.slnx      text eol=crlf
+
+############################################################
+# Shell on Windows
+############################################################
+*.bat       text eol=crlf
+*.ps1       text eol=crlf
+
+############################################################
+# Documents
+# Keep diagram files exactly as draw.io writes them (LF)
+############################################################
+*.drawio    text eol=lf
+*.svg       text eol=lf
+*.md        text eol=crlf
+
+############################################################
+# Binary files: never touch
+############################################################
+# Images / documents
+*.png       binary
+*.jpg       binary
+*.pdf       binary
+
+# Office 365 files
+*.xlsx      binary
+*.docx      binary
+
+# Build output / flash images
+*.elf       binary
+*.hex       binary
+*.srec      binary
+*.mot       binary
+*.bin       binary
+*.o         binary
+*.a         binary
+
+# Shortcuts on Windows
+*.lnk       binary

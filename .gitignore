@@ -1,0 +1,60 @@
+############################################################
+#  Exclude files/folders produced through building 
+############################################################
+*/TriCore */
+*.o
+*.d
+*.src
+*.elf
+*.map
+*.hex
+*.srec
+*.mot
+*.exe
+*.launch
+
+
+############################################################
+# ADS & VS code
+############################################################
+*/.settings/language.settings.xml
+.metadata/
+RemoteSystemsTempFiles/
+/.vscode/
+
+############################################################
+# Exclude library files from Infineon
+############################################################
+# application
+/application/Libraries/
+# bootloader
+/bootloader/Libraries/
+
+############################################################
+# Exclude output files of building
+############################################################
+# application
+/application/TriCore Debug (GCC)/
+/application/TriCore Release (GCC)/
+/application/TriCore Debug (TASKING)/
+/application/TriCore Release (TASKING)/
+# bootloader
+/bootloader/TriCore Debug (GCC)/
+/bootloader/TriCore Release (GCC)/
+/bootloader/TriCore Debug (TASKING)/
+/bootloader/TriCore Release (TASKING)/
+
+############################################################
+# Visual Studio
+############################################################
+*/.vs/*
+tools/*/[Oo]bj/*
+tools/*/[Bb]in/*
+*.user
+
+############################################################
+# Temporal Files
+############################################################
+*.bak
+*.bk
+/private/
